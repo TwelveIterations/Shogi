@@ -47,6 +47,7 @@ includeBuild('build-logic')
 include('shogi-api')
 include('common')
 if (include_fabric == "true") {
+    include('shogi-api-fabric')
     include('fabric')
     include('fabric-example')
 }

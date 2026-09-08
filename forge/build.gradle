@@ -63,6 +63,7 @@ task curseforge(type: net.darkhax.curseforgegradle.TaskPublishCurseForge) {
     mainFile.changelog = rootProject.file('CHANGELOG.md').text
     mainFile.addGameVersion(libs.minecraft.get().version)
     mainFile.releaseType = "release"
+    project.findProperty("curseforge_environments")?.split(",")?.toList()?.each { mainFile.addEnvironment(it) }
 }
 
 modrinth {

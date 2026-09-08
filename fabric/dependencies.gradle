@@ -1,3 +1,4 @@
 dependencies {
-    modImplementation include(project(':shogi-api'))
+    modImplementation project(':shogi-api')
+    include project(path: ':shogi-api-fabric', configuration: 'fabricRemappedElements')
 }

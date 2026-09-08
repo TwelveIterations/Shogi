@@ -10,11 +10,6 @@ neoForge {
         accessTransformers.add(at.absolutePath)
     }
 
-    parchment {
-        minecraftVersion = libs.versions.minecraft.get()
-        mappingsVersion = libs.parchment.get().version
-    }
-
     runs {
         configureEach {
             systemProperty('neoforge.enabledGameTestNamespaces', 'shogi_example')
