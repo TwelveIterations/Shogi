@@ -48,8 +48,8 @@ class IsFluidTest {
 
     @Test
     void identifiesSourceFluid() {
-        assertTrue(IS_FLUID_SOURCE.apply(MutableShogiContext.of(Fluids.WATER.defaultFluidState())).left().orElseThrow());
-        assertFalse(IS_FLUID_SOURCE.apply(MutableShogiContext.of(Fluids.FLOWING_WATER.defaultFluidState())).left().orElseThrow());
+        assertTrue(IS_FLUID_SOURCE.apply(MutableShogiContext.of(Fluids.WATER.getSource())).left().orElseThrow());
+        assertFalse(IS_FLUID_SOURCE.apply(MutableShogiContext.of(Fluids.WATER.getFlowing(5))).left().orElseThrow());
     }
 
     @Test
