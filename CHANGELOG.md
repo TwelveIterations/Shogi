@@ -1,1 +1,1 @@
-- Updated to Minecraft 26.4
+- Fixed crash in `is_any_structure` and `is_structure` when a structure is queried in a chunk but not matched at its specific position
