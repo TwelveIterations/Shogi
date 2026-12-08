@@ -27,7 +27,7 @@ public record IsStructure(HolderSet<Structure> structure) implements ShogiEffect
         if (level instanceof ServerLevel serverLevel) {
             final var structureManager = serverLevel.structureManager();
             final var structureStart = structureManager.getStructureWithPieceAt(pos, structure);
-            return Either.left(structureManager.structureHasPieceAt(pos, structureStart));
+            return Either.left(structureStart != null && structureManager.structureHasPieceAt(pos, structureStart));
         }
         return Either.right(ShogiDeferred.INSTANCE);
     }

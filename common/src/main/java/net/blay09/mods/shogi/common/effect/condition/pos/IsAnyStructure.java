@@ -23,7 +23,7 @@ public class IsAnyStructure implements ShogiEffect<Boolean> {
             final var structures = structureManager.getAllStructuresAt(pos);
             for (final var structure : structures.keySet()) {
                 final var structureStart = structureManager.getStructureAt(pos, structure);
-                if (structureManager.structureHasPieceAt(pos, structureStart)) {
+                if (structureStart != null && structureManager.structureHasPieceAt(pos, structureStart)) {
                     return Either.left(true);
                 }
             }
